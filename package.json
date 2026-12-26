@@ -35,7 +35,7 @@
   },
   "devDependencies": {
     "@qloo/qloo-harness": "^0.1.26",
-    "vite": "^8.3.4"
+    "vite": "^8.3.7"
   },
   "overrides": {
     "@earendil-works/pi-coding-agent": "0.86.0"
